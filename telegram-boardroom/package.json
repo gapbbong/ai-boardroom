@@ -1,0 +1,14 @@
+{
+  "name": "telegram-boardroom",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram group chat bot: 이선생님, Claude, and GPT talk together in one room.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
